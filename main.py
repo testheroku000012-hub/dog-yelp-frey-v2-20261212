@@ -10,11 +10,14 @@ renews anyway, which is the thing it keeps coming back for.
 
 import os
 
-REVIEW = (
-    "★★★★☆ Every night at 11:04 he says 'one episode,' wakes on "
+RATING = "★★★★☆"
+COMPLAINT = (
+    "Every night at 11:04 he says 'one episode,' wakes on "
     "the couch at 2, and carries me to bed like I'm the one who fell "
-    "asleep. Five-star blanket, two-star management; renewing anyway."
+    "asleep."
 )
+VERDICT = "Five-star blanket, two-star management; renewing anyway."
+REVIEW = f"{RATING} {COMPLAINT} {VERDICT}"
 
 
 def main() -> None:
